@@ -1,4 +1,4 @@
-Welcome to the AngelInvest wiki!
+Welcome to the Ohana wiki!
 
 
-# _**AngelInvest Design Documents**_
+# _**Ohana Design Documents**_
