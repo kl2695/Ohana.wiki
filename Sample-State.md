@@ -1,5 +1,5 @@
 # sample state
-
+```javascript 
 {
   entities: {  
     users: {   
@@ -90,3 +90,4 @@
     }  
   }  
 }  
+```javascript
