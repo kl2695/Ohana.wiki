@@ -2,11 +2,11 @@
 
 Ohana is a social media application whose general purpose is to provide groups of friends a simple and fun way to keep in touch with each other. 
 
-##1. New account creation, login, and guest/demo login 
+## 1. New account creation, login, and guest/demo login 
 
-##2. A production README 
+## 2. A production README 
 
-##3. Hosting on heroku 
+## 3. Hosting on heroku 
 
 ##4. Chat 
 
