@@ -1,9 +1,9 @@
 # sample state
 
 {
-  entities: {
-    users: {
-      11: {
+  entities: {  
+    users: {  
+      11: {  
         id: 11,
         username: "kzlee51",
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
