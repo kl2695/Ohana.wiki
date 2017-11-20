@@ -1,7 +1,14 @@
 # React Component Hierarchy 
 
-## General 
+## Functional Component Hierarchy 
++ App  
 * navbar 
 * main page 
 * footer 
 
+
+## NavBar 
++NavBar
+*Components 
+-SessionButtonsContainer + SessionButtons 
+*State: session
