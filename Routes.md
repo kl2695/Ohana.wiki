@@ -4,7 +4,7 @@
 - GET / StaticPagesController#root 
 
 ## API Endpoints 
-###users 
+### users 
 - GET /api/users - returns a list of all users 
 - POST /api/users - Sign up a user 
 - GET /api/users/:userId - shows the profile page of a user 
