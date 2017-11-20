@@ -60,6 +60,7 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------|
 | id | integer  | not null, primary key |
+| user_id  | integer  | not null |
 | group_id  | integer  | not null |
 | time | datetime  | not null |
 | body | string  | not null |
