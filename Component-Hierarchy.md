@@ -9,6 +9,6 @@
 
 ## NavBar 
 + NavBar
-* Components 
-- SessionButtonsContainer + SessionButtons 
-* State: session
+    * Components 
+         - SessionButtonsContainer + SessionButtons 
+    * State: session
