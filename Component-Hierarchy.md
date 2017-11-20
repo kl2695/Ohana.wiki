@@ -70,7 +70,7 @@ Note: All other components are rendered inside of Mainpage
    - Route /#/login and /#/signup 
    - State: errors.login 
 
-UsersSearch 
+## UsersSearch 
 - UserSearchIndexContainer + UserSearchIndex 
     - Route: /#/ 
     - State: ui 
