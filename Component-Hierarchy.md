@@ -2,13 +2,13 @@
 
 ## Functional Component Hierarchy 
 * App  
-** navbar 
-** main page 
-** footer 
-
+    * navbar 
+    * main page 
+    * footer 
+ 
 
 ## NavBar 
-+NavBar
-*Components 
--SessionButtonsContainer + SessionButtons 
-*State: session
++ NavBar
+* Components 
+- SessionButtonsContainer + SessionButtons 
+* State: session
