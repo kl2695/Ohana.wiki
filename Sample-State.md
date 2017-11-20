@@ -46,13 +46,13 @@
         user_id: 5,   
         group_id: 4, 
         title: 'Tom Brady is the GOAT',
-        body: 'Let's go Pats!'   
+        body: 'Lets go Pats!'   
       },  
       2: {  
         id: 2,   
         user_id: 6,   
         group_id: 2, 
-        title: 'Happy Mother's day!', 
+        title: 'Happy Mothers day!', 
         body: 'Thank you to my beautiful mother for all that you've done over the years'
       },  
       3: {  
@@ -60,7 +60,7 @@
         user_id: 8,   
         group_id: 10, 
         title: 'Do dogs sleep?', 
-        body: 'I'm not really sure' 
+        body: 'Im not really sure' 
       }  
   },   
 
