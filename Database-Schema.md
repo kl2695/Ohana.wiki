@@ -62,6 +62,7 @@
 | id | integer  | not null, primary key |
 | group_id  | integer  | not null |
 | time | datetime  | not null |
+| body | string  | not null |
 | created_at | datetime  | not null |
 | updated_at | datetime  | not null |
 
