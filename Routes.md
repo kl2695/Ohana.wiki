@@ -16,7 +16,7 @@
 - DELETE /api/session - log out 
 
 ### groups 
-- GET /api/moments - returns a list of all groups 
+- GET /api/groups - returns a list of all groups 
 - GET /api/groups/:groupId - returns a single group 
 - POST /api/groups - creates a group 
 - PATCH /api/groups/:groupId - edit a group 
@@ -43,8 +43,10 @@
 - /users/:userId - user profile 
 - /moments/new - create a moment 
 - /moments/:momentId - show a moment 
-- /moments/:momentId/edit - update a moment 
-
+- /moments/:momentId/edit - update a moment
+- /groups/new - create a group 
+- /groups/:groupId - show a group  
+- /groups/:groupId/edit - update a group 
 
 
 
