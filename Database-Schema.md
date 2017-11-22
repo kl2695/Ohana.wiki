@@ -15,8 +15,17 @@
 | created_at | datetime  | not null |
 | updated_at | datetime  | not null |
 
+## groups
 
-## groups 
+| column name  | data type | details |
+| ------------- | ------------- | ------------|
+| id | integer  | not null, primary key |
+| name  | integer  | not null |
+| picture | string  |  |
+| created_at | datetime  | not null |
+| updated_at | datetime  | not null |
+
+## group links
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------|
@@ -27,17 +36,6 @@
 | updated_at | datetime  | not null |
 
 
-
-
-## user groups 
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------|
-| id | integer  | not null, primary key |
-| name  | integer  | not null |
-| picture | string  |  |
-| created_at | datetime  | not null |
-| updated_at | datetime  | not null |
 
 
 
