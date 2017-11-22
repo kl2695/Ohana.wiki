@@ -30,7 +30,7 @@ Note: All other components are rendered inside of Mainpage
     - State: groups[:id], users[:id] 
 
 - GroupFormContainer + GroupForm 
-     - Route: /#/groups/:groupId 
+     - Route: /#/groups/new
 
 
 ## Moments 
